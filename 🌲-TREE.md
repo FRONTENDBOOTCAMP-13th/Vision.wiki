@@ -1,4 +1,4 @@
-###### updated 2025. 3. 18 PM 11:54
+updated 2025. 3. 18 PM 11:54
 
 **Vision (root)**
 - index.html
@@ -66,3 +66,4 @@
       - primary.svg
       - wh.svg
   - **./font**
+
