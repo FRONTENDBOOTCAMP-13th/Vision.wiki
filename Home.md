@@ -1,1 +1,1 @@
-Welcome to the Vision wiki!
+![null](https://github.com/user-attachments/assets/6ec7270f-8f70-4a49-9e8e-ea87fdb42e6c)
