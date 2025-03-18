@@ -1,0 +1,68 @@
+###### updated 2025. 3. 18 PM 11:54
+
+**Vision (root)**
+- index.html
+- **./src**
+  - style.css
+  - main.js
+  - **./item**
+    - main.html/css
+  - **./etc**
+  - **./components**
+    - event-info.html/css
+    - footer.html/css
+    - header.html/css
+    - item-img.html/css
+    - item-info.html/css
+    - main-banner.html/css
+    - menu-list.html/css
+    - mobile-button.html/css
+    - nav.html/css
+    - recent-view.html/css
+    - sub-banner.html/css
+- **./public**
+  - **./image**
+    - **./banner**
+      - main-mobile.webp
+      - main-web.webp
+      - sub-mobile.webp
+      - sub-web.webp
+    - **./icon**
+      - icon-01.webp
+      - icon-02.webp
+      - icon-03.webp
+      - icon-04.webp
+      - icon-05.webp
+      - icon-06.webp
+      - icon-07.webp
+      - icon-08.webp
+      - icon-09.webp
+      - icon-10.webp
+    - **./item-horizontal**
+      - item-horizontal-01.webp
+      - item-horizontal-02.webp
+    - **./item-search**
+      - search-list-01.webp
+      - search-list-02.webp
+      - search-list-03.webp
+      - search-list-04.webp
+      - search-list-05.webp
+      - search-list-06.webp
+      - search-list-07.webp
+      - search-list-08.webp
+      - search-list-09.webp
+    - **./item-vertical**
+      - vertical-01.webp
+      - vertical-02.webp
+      - vertical-03.webp
+      - vertical-04.webp
+      - vertical-05.webp
+      - vertical-06.webp
+      - vertical-07.webp
+      - vertical-08.webp
+      - vertical-09.webp
+      - vertical-10.webp
+    - **./logo**
+      - primary.svg
+      - wh.svg
+  - **./font**
