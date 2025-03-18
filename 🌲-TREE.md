@@ -68,4 +68,6 @@ updated 2025. 3. 18 PM 11:54
       - primary.svg
       - wh.svg
   - **./font**
-
+      - pretendardvariable.css
+      - **./woff2**
+        - PretendardVariable.woff2
